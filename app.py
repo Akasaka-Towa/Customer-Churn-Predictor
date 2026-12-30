@@ -56,4 +56,4 @@ with report:
         col.metric(k, f"{v:.3f}")
     st.dataframe(b["board"], hide_index=True)
     st.subheader("What drives churn")
-    st.bar_chart(b["importance"])
+    st.bar_chart(b["importance"].sort_values(ascending=False), sort=False)
